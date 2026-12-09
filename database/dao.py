@@ -38,7 +38,7 @@ class DAO:
 
         result = []
         cursor = cnx.cursor(dictionary=True)
-        query = "SELECT id_stazione1, id_stazione2 FROM tratta WHERE anno <= %s"
+        query = "SELECT id_stazione1, id_stazione2 FROM tratta WHERE anno <= %s"  #stazioni scelte per anno
 
         try:
             cursor.execute(query, (year,))

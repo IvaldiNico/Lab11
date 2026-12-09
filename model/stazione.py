@@ -16,4 +16,4 @@ class Stazione:
         return hash(self.id)
 
     def __str__(self):
-        return f"{self.nome}, ({self.localita})"
+        return f"{self.nome} ({self.localita})"

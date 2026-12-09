@@ -70,7 +70,7 @@ class Model:
         raggiungibili = list(tree.nodes())
         raggiungibili.remove(start)
 
-        visitati = []   #2 metodo: iterazione
+        visitati = []   #2 metodo: iterazione con deque
         da_visitare = deque([start])
 
         while da_visitare:
